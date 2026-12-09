@@ -9,6 +9,19 @@ plus exercises and other ways to make it better.
 - **"What could it be":** rule-based database first (offline, free), AI explanations added later.
 - **Audience:** just me. Everything is saved on the device and there are no accounts.
 - **Extra features wanted:** pain tracking over time, exercise plans + reminders, training/sport profile.
+- **Diagnosis = AI prompt (v0.2):** instead of built-in rules, the app builds a detailed prompt to paste into an AI.
+- **Exact spot:** pins at the exact tapped point (not just whole muscles), plus "spreads to" pins.
+- **Training:** home training. **Language:** English.
+
+## Status
+- [x] Body map with pins, zoom, front/back
+- [x] Pain description form + red-flag warnings
+- [x] AI assessment prompt + progress check-in prompt
+- [x] Daily pain log, exercise tick-off, chart, saved plan
+- [x] Profile (home training, equipment) + backup/restore
+- [ ] Reminders/notifications (needs a service worker)
+- [ ] Finer muscle detail (rotator cuff, serratus, scalenes as separate areas)
+- [ ] Optional: call an AI directly from the app instead of copy/paste
 
 ---
 
