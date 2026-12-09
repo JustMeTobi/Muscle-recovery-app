@@ -4,6 +4,12 @@
 Tap where it hurts on a body map, describe the pain, and get a list of what it **might** be,
 plus exercises and other ways to make it better.
 
+## Decisions so far
+- **Platform:** web app that works on the phone (PWA, can be added to the home screen). React + Vite + TypeScript.
+- **"What could it be":** rule-based database first (offline, free), AI explanations added later.
+- **Audience:** just me. Everything is saved on the device and there are no accounts.
+- **Extra features wanted:** pain tracking over time, exercise plans + reminders, training/sport profile.
+
 ---
 
 ## 1. Main user flow
@@ -81,7 +87,7 @@ Hamstrings, Adductors, Calves, Tibialis anterior.
 |---|---|
 | **Web app (React + Vite), works on phone too (PWA)** | Fastest to build and test, runs everywhere |
 | React Native / Expo | Real iOS/Android app in the stores |
-| Backend: none at first (data saved on the device) → Supabase later | Accounts and sync across devices |
+| Data saved on the device (IndexedDB/localStorage), no backend | Chosen: personal use only |
 
 ---
 
@@ -90,7 +96,8 @@ Hamstrings, Adductors, Calves, Tibialis anterior.
    Data saved on the device.
 2. **Tracking**: save issues, daily pain log, progress chart, exercise checklist and reminders.
 3. **Smarter**: AI follow-up questions and explanations, more detailed muscles, exercise videos.
-4. **Extras** (pick from the questions below).
+4. **Profile-aware advice**: your sport or gym routine changes the advice
+   (e.g. "swap heavy deadlifts for hip thrusts this week").
 
 ---
 
